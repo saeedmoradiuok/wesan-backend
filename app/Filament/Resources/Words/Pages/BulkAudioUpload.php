@@ -45,7 +45,7 @@ class BulkAudioUpload extends Page implements HasSchemas
                         'audio/flac',
                     ])
                     ->disk('download')
-                    ->directory('words/audios')
+                    ->directory('words/voices')
                     ->visibility('public')
                     ->preserveFilenames()
                     ->required(),
@@ -86,7 +86,7 @@ class BulkAudioUpload extends Page implements HasSchemas
             }
 
             $disk->putFileAs(
-                'words/audios',
+                'words/voices',
                 $audio,
                 $originalName
             );
