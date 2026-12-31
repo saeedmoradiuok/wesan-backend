@@ -13,6 +13,12 @@ return [
     | a conventional file to locate the various service credentials.
     |
     */
+    'ippanel' => [
+        'url' => env('IPPANEL_API_URL'),
+        'token' => env('IPPANEL_API_TOKEN'),
+        'sender' => env('IPPANEL_SENDER'),
+        'pattern_code' => env('IPPANEL_PATTERN_CODE'),
+    ],
 
     'postmark' => [
         'token' => env('POSTMARK_TOKEN'),
